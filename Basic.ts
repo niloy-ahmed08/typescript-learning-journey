@@ -56,6 +56,10 @@ const mainuser : user = {
   OUrWish = 98
 
 
+  let iamdevoloper : string | boolean
+  
+  iamdevoloper = false
+
 
 //   Step 6 Literal Type nirdisto value chara onno kuno value dauya jabe nh 
 
@@ -64,6 +68,11 @@ const mainuser : user = {
 
 
      const Country : Bangladesh = 'Bat-mainton'
+
+
+     type devoloper = 'nextjs' | 'typescript'
+
+     const software : devoloper = 'nextjs'
 
 
     //  Object With Litereal Type   
@@ -86,6 +95,26 @@ const mainuser : user = {
          Town: false,
          City: 20,
          AllChoice: "Cricket"
+     }
+
+
+
+     type  people = 'male' | 'famle'
+
+
+     type allpeople = {
+
+        he : string,
+        she : number,
+        man : people,
+     } 
+
+
+     const literalpeople : allpeople = {
+
+         he : 'niloy',
+         she : 25,
+         man : 'male'
      }
 
 
@@ -112,6 +141,30 @@ const mainuser : user = {
         age: 25,
         StockName: ["React", "Node.js", "TypeScript"],
         EXperience: [2, 3, 4]
+    }
+
+
+
+    type automation = {
+        clude : string,
+        chtgpt : number
+    }
+
+    
+    type automationtwo = {
+        cludetwo : string,
+        chtgptthree : number
+    }
+
+
+    type Aiinginear = automation & automationtwo ;
+
+
+    const allAIplatfrom : Aiinginear = {
+        clude: "Claude",
+        chtgpt: 1,
+        cludetwo: "Claude 2",
+        chtgptthree: 2
     }
 
 
