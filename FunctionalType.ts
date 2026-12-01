@@ -73,7 +73,6 @@ console.log(defacult('niloy',25))
 
 
 
-
 // Arrow function   
 
 
@@ -128,3 +127,91 @@ console.log(add(40,10))
   }
 
   console.log(productscard(Products))
+
+
+  // chatGpt challange    
+
+
+
+     
+
+    type ProductStatus = "available" | "unavailable";
+
+
+    type productcardtwo = {
+
+       title : string,
+       id : number,
+       status : productstatus
+
+    }
+
+
+    const productdata : productcardtwo  = {
+      title: "i phone 17",
+      id: 101,
+      status: "Avaliable"
+    }
+
+
+    function ProductAIdettels(aiproduct:productcardtwo) : string {
+
+      return ` title : ${aiproduct.title}, ID:${aiproduct.id}, staus:${aiproduct.status} `
+      
+    }
+
+    console.log(ProductAIdettels(productdata))
+
+    type secstatus = 'available' | 'unavailable' 
+
+
+    type productdatatwo =   {
+
+      title : string,
+      id : number,
+      statust : secstatus,
+    }
+
+      const productse : productdatatwo[] = [
+        {title:'headset',id:105,statust:'available'},
+            {title:'MacBook',id:106,statust:'unavailable'},
+         {title:'pc',id:107,statust:'available'},
+        {title:'laptop',id:108,statust:'available'},
+      {title:'MacBook',id:109,statust:'unavailable'},
+          {title:'MacBook',id:110,statust:'unavailable'}
+      ]
+
+
+
+      function chapgptdata(chatgptproduct: productdatatwo[]): string {
+        return chatgptproduct.map((itemai) => {
+          return `Title: ${itemai.title}`
+       }).join("\n");
+
+      }
+
+      function filterdata(productfilter:productdatatwo[]):string {
+
+        return productfilter.map((itemfilter)=>{
+
+          return itemfilter.statust == 'unavailable';
+
+        }).join("\n");
+        
+      }
+
+            function filterdatas(productfilters:productdatatwo[]):string {
+
+        return productfilters.map((itemfilters)=>{
+
+          return itemfilters.id < 110;
+
+        }).join("\n");
+        
+      }
+        console.log(filterdata(productse))
+
+      console.log(chapgptdata(productse))
+
+      console.log(filterdatas(productse))
+
